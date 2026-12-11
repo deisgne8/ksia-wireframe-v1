@@ -1,6 +1,4 @@
-KSIA connected website prototype
+KSIA wireframe — updated to KSIA Sitemap (1).pptx
 
-Design demonstration with illustrative editorial copy.
-Main sections: About KSIA, Explore the Masterplan, Business Opportunities, Sustainability & Impact, News & Media, Contact Us.
-All project announcements, zone labels and participation details require approval. Forms do not transmit or store data.
-Images and brand artwork originate from the strategy deck supplied for this review.
+Six main navigation sections: About KSIA, Programs & Initiatives, Business & Opportunities, News & Media, Careers and Master Plan. Contact Us is a separate header action.
+All body copy and zone layouts are illustrative. No job applications, contact messages, registrations or bids are submitted.
