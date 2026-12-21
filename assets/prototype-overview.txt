@@ -1,4 +1,4 @@
-KSIA wireframe — updated to KSIA Sitemap (1).pptx
+KSIA wireframe — updated to KSIA Sitemap V4.0.pptx
 
-Six main navigation sections: About KSIA, Programs & Initiatives, Business & Opportunities, News & Media, Careers and Master Plan. Contact Us is a separate header action.
+Main navigation: About KSIA, Master Plan, Programs & Initiatives, Business & Opportunities and News & Media. Careers is part of Business & Opportunities. Contact Us is a separate header action.
 All body copy and zone layouts are illustrative. No job applications, contact messages, registrations or bids are submitted.
