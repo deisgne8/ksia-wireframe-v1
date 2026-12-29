@@ -9,7 +9,7 @@
   status.textContent='';form.elements.email.setCustomValidity('');form.elements.business_email.setCustomValidity('');
  }
  const aliases={careers:'hr',media:'pr',press:'pr',sponsorship:'events',investments:'investment',vendors:'vendor'};
- let topic=new URLSearchParams(location.search).get('topic');if(topic){topic=aliases[topic]||topic;if([...category.options].some(o=>o.value===topic))category.value=topic}
+ let topic=new URLSearchParams(location.search).get('topic');if(topic==='airlines'){topic='general';form.elements.subject.value='Airline opportunities enquiry'}if(topic){topic=aliases[topic]||topic;if([...category.options].some(o=>o.value===topic))category.value=topic}
  category.addEventListener('change',update);['vendor_registered','vendor_experience','vendor_certificate'].forEach(name=>form.elements[name].addEventListener('change',update));
  form.addEventListener('input',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('');status.textContent=''});form.addEventListener('change',e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('')});
  form.addEventListener('submit',event=>{
